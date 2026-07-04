@@ -1,0 +1,6 @@
+# Ignore everything in root except these 2 folders
+/*
+!/matrimony_backend
+!/frontend
+!.gitignore
+!README.md
