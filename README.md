@@ -137,8 +137,11 @@ Use strong SECRET_KEY in productionSet DEBUG=False in productionUse HTTPS and pr
 🤝 Contributing
 
 Fork the repoCreate feature branch: git checkout -b feature-nameCommit: git commit -m 'Add feature'Push: git push origin feature-nameCreate Pull Request
+
 📄 License
+
 This project is licensed under the MIT License.
+
 ```
 📞 Contact
 Developer: Shabna
